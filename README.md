@@ -1,5 +1,5 @@
-Co-founder at [Lampson](https://lampson.ai). GPU-accelerated formal verification for engineering, physics, and systems.
+I am co-founder and CEO of [Lampson](https://lampson.ai). We build independent verification for AI compute. Our engines prove that kernels, compilers, and serving code give the right answer on NVIDIA, AMD, and custom chips across FP8 and FP4.
 
-Formal proofs: [3D circular pipe traveling waves](https://github.com/krisselberg/pipe-3d-cap-cert) and [3D plane Couette Nagata equilibrium](https://github.com/krisselberg/nagata-3d-cap-cert) (computer-assisted Navier-Stokes existence proofs with standalone CPU FLINT/Arb verifiers).
+Before Lampson, I was the first engineer at UniversalAGI and studied CS at Princeton.
 
-Upstream EDA: [OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD/pulls?q=is%3Apr+author%3Akrisselberg) (Kokkos GPU/CPU timing and primal-dual gate sizing), [EPFL MIG benchmarks](https://github.com/lsils/benchmarks-mig/pull/2) (-1,426 gates across 17 circuits).
+The public repos below hold past research and open proof checks from [ProofRun](https://proofrun.org). They are separate from Lampson's private product code.
