@@ -1,4 +1,4 @@
-I am co-founder and CEO of [Lampson](https://lampson.ai). We build independent verification for AI compute. Our engines prove that kernels, compilers, and serving code give the right answer on NVIDIA, AMD, and custom chips across FP8 and FP4.
+I am co-founder and CEO of [Lampson](https://lampson.ai). We build independent verification for AI compute, verifying compiled GPU kernels, compilers, and AI serving stacks on NVIDIA today (with AMD ROCm validation and custom silicon next).
 
 Before Lampson, I was the first engineer at UniversalAGI and studied CS at Princeton.
 
